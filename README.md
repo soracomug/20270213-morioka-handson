@@ -28,8 +28,8 @@ Wio LTE JP Version と SORACOM IoT SIM を使い、「LEDを光らせる → LTE
 ## 持ち物
 
 - PC（Windows 10/11 または macOS）
-- データ通信対応の microUSB ケーブル（充電専用は不可）
-- Wio LTE JP Version、SORACOM IoT SIM（plan-D、nano）など、その他の機材は資料の「持ち物・機材」を参照してください
+
+Wio LTE JP Version、microUSB ケーブル、SORACOM IoT SIM などの機材は、イベント当日に貸し出します。
 
 ## 参考リンク
 
